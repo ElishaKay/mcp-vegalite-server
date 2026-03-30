@@ -6,6 +6,10 @@
 ## Overview
 A Model Context Protocol (MCP) server implementation that provides the LLM an interface for visualizing data using Vega-Lite syntax.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/isaacwasserman-mcp-vegalite-server).
+
 ## Components
 
 ### Tools
